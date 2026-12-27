@@ -287,3 +287,15 @@
 2026-10-18 17:13:44 | INFO     | src.utils.voice_handler:text_to_speech:155 — Generating speech in language: hi
 2026-10-18 17:14:01 | SUCCESS  | src.utils.voice_handler:text_to_speech:179 — Speech generated: 206592 bytes
 2026-10-18 17:14:01 | INFO     | __main__:process_query:231 — Query processed — confidence: 0.6, language: Hindi
+2026-12-27 12:01:09 | INFO     | src.core.pdf_parser:parse:69 — Parsing PDF from path: /private/var/folders/xw/ztvm2cm96vv6gqw94b6n6qtm0000gn/T/pytest-of-deepakkumar/pytest-1/test_parse_generated_pdf0/test.pdf
+2026-12-27 12:01:09 | SUCCESS  | src.core.pdf_parser:_extract:139 — Parsed 'test.pdf': 1 pages, 3 words
+2026-12-27 12:01:09 | INFO     | src.core.pdf_parser:parse:66 — Parsing PDF from uploaded bytes...
+2026-12-27 12:01:09 | SUCCESS  | src.core.pdf_parser:_extract:139 — Parsed 'uploaded_document.pdf': 1 pages, 3 words
+2026-12-27 12:01:09 | INFO     | src.core.pdf_parser:parse:69 — Parsing PDF from path: /private/var/folders/xw/ztvm2cm96vv6gqw94b6n6qtm0000gn/T/pytest-of-deepakkumar/pytest-1/test_get_page_range0/test.pdf
+2026-12-27 12:01:09 | SUCCESS  | src.core.pdf_parser:_extract:139 — Parsed 'test.pdf': 1 pages, 3 words
+2026-12-27 12:10:13 | INFO     | src.core.pdf_parser:parse:69 — Parsing PDF from path: /private/var/folders/xw/ztvm2cm96vv6gqw94b6n6qtm0000gn/T/pytest-of-deepakkumar/pytest-2/test_parse_generated_pdf0/test.pdf
+2026-12-27 12:10:13 | SUCCESS  | src.core.pdf_parser:_extract:139 — Parsed 'test.pdf': 1 pages, 3 words
+2026-12-27 12:10:13 | INFO     | src.core.pdf_parser:parse:66 — Parsing PDF from uploaded bytes...
+2026-12-27 12:10:13 | SUCCESS  | src.core.pdf_parser:_extract:139 — Parsed 'uploaded_document.pdf': 1 pages, 3 words
+2026-12-27 12:10:13 | INFO     | src.core.pdf_parser:parse:69 — Parsing PDF from path: /private/var/folders/xw/ztvm2cm96vv6gqw94b6n6qtm0000gn/T/pytest-of-deepakkumar/pytest-2/test_get_page_range0/test.pdf
+2026-12-27 12:10:13 | SUCCESS  | src.core.pdf_parser:_extract:139 — Parsed 'test.pdf': 1 pages, 3 words
